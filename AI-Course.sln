@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AI-Course", "src\AI-Course\AI-Course.csproj", "{6FE46993-F37D-4193-B84A-FBC1E2EC2EC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ollama", "src\Ollama\Ollama.csproj", "{961435B3-677F-46B1-8531-3E8EC59637AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6FE46993-F37D-4193-B84A-FBC1E2EC2EC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FE46993-F37D-4193-B84A-FBC1E2EC2EC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FE46993-F37D-4193-B84A-FBC1E2EC2EC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FE46993-F37D-4193-B84A-FBC1E2EC2EC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{961435B3-677F-46B1-8531-3E8EC59637AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{961435B3-677F-46B1-8531-3E8EC59637AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{961435B3-677F-46B1-8531-3E8EC59637AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{961435B3-677F-46B1-8531-3E8EC59637AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
